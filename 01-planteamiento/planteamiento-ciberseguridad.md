@@ -30,5 +30,6 @@
 
 ## Notas
 
+- Glosario de términos: [[02-estado-del-arte/glosario-ciberseguridad]].
 - Se conserva la versión B2B como caso ilustrativo: [[planteamiento-b2b]].
 - Posible codirección entre el laboratorio de lenguaje natural y el de ciberseguridad del CIC (verificar reglamento).
